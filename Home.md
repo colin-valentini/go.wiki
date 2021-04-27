@@ -7,3 +7,4 @@
 * [Official GoLang GitHub Wiki](https://github.com/golang/go/wiki)
 * [GoLang Packages](https://golang.org/pkg/)
 * [StackOverflow GoLang](https://stackoverflow.com/questions/tagged/go)
+* `go doc <package>.<function>`
